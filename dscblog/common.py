@@ -17,7 +17,7 @@ class DateTimeEncoder(JSONEncoder):
 
 def apiRespond(code, **data):
     res = HttpResponse(json.dumps(data, cls=DateTimeEncoder),
-                       content_type="text/json")
+                       content_type="application/json")
     res.status_code = code
     return res
 
